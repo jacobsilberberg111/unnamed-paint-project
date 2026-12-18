@@ -1,5 +1,7 @@
 # Scan to Quote
 
+> **Unused prototype built for a hackathon; not maintained.**
+
 iPad app: LiDAR room scan → accurate wall, ceiling, door and window measurements.
 This is the scanning core only; quoting, voice notes and the PDF come next.
 
